@@ -13,6 +13,7 @@ else
 {
     Console.WriteLine("Reprovado");
 }
+Console.ReadKey();
 
 
 // Verificação de par ou ímpar
@@ -28,6 +29,7 @@ else
 {
     Console.WriteLine("Esse número é ímpar.");
 }
+Console.ReadKey();
 
 
 // Maior de dois números
@@ -48,6 +50,7 @@ else
 {
     Console.WriteLine("Os dois números são iguais");
 }
+Console.ReadKey();
 
 
 // Cálculo de IMC (Índice de Massa Corporal)
@@ -61,6 +64,7 @@ if (IMC < 18.5) { Console.WriteLine("Está abaixo do peso"); }
 else if (IMC < 24.9) { Console.WriteLine("Está com peso normal"); }
 else if (IMC < 29.9) { Console.WriteLine("Está sobrepeso"); }
 else { Console.WriteLine("Está obeso"); }
+Console.ReadKey();
 
 
 // Verificação de múltiplos
@@ -81,6 +85,7 @@ else
 {
     Console.WriteLine("Nenhum número é múltiplo do outro");
 }
+Console.ReadKey();
 
 
 // Cálculo de desconto em produto
@@ -97,6 +102,7 @@ if (Pagamento == 1)
 }
 
 Console.WriteLine("Valor a ser pago: " + Preco);
+Console.ReadKey();
 
 
 // Classificação de triângulo
@@ -125,6 +131,7 @@ else
 {
     Console.WriteLine("Não é um triângulo");
 }
+Console.ReadKey();
 
 
 // Cálculo de média ponderada
@@ -161,3 +168,4 @@ else
 {
     Console.WriteLine("Nota A");
 }
+Console.ReadKey();
